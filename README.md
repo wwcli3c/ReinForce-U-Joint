@@ -1,32 +1,48 @@
-# ReinForce-U-Joint
+<p align="center"><img src="assets/banner.svg" width="100%" alt="Reinforced U-Joint. A mechanical joint redesigned with a thicker base, support ribs and rounded edges."></p>
 
-🔩 U-Shaped Reinforced Joint – Project Overview
-This is a redesigned U-shaped mechanical joint made to be stronger and more durable than the original version. It's modeled using CAD tools like Onshape and SolidWorks, and it's ready for real-world testing through FEA (Finite Element Analysis).
+A U-shaped mechanical joint, redesigned to be stronger than the original version while keeping its size limits. Modelled with Onshape and SolidWorks.
 
-📐 Key Dimensions & Features
-Base diameter: 45 mm
+<p align="center">
+  <a href="#demo"><img src="assets/nav/demo.svg" width="32%" alt="Demo: From drawing to part"></a>
+  <a href="#dimensions"><img src="assets/nav/dimensions.svg" width="32%" alt="Dimensions: Key sizes and features"></a>
+  <a href="#what-changed"><img src="assets/nav/changes.svg" width="32%" alt="Changes: What makes it stronger"></a>
+</p>
 
-Arm width (span): 54 mm
+<p align="center"><img src="https://img.shields.io/badge/Onshape-CAD-1b5faa?style=for-the-badge" alt="Onshape"> <img src="https://img.shields.io/badge/SolidWorks-CAD-d71920?style=for-the-badge" alt="SolidWorks"></p>
 
-Total height: 29 mm
+## Demo
 
-Base thickness: 6 mm (increased for strength)
+<p align="center"><img src="assets/demo.gif" width="100%" alt="The CAD render of the joint appears over its line drawing, next to its main dimensions"></p>
 
-Holes: 3 on the base, 2 pivot holes on the arms
+<sub>The CAD render over a line drawing made from the same image.</sub>
 
-Support ribs: 2 internal ribs for added structural integrity
+## Dimensions
 
-Rounded edges: 4 mm fillets to reduce stress points
+| Feature | Value |
+|---|---|
+| Base diameter | 45 mm |
+| Span across the arms | 54 mm |
+| Total height | 29 mm |
+| Base thickness | 6 mm |
+| Holes | 3 in the base, 2 pivot holes in the arms |
+| Support ribs | 2 |
+| Edge fillets | 4 mm |
 
-💡 What’s Improved
-Thicker base for better load support
+## What changed
 
-Internal ribs to strengthen the connection between arms and base
+| Change | Reason |
+|---|---|
+| Thicker base | Better support under load |
+| Support ribs | Strengthen the connection between the arms and the base |
+| Rounded edges | Reduce stress concentration at the corners |
 
-Rounded corners to prevent weak spots
+![The joint with its 45, 54 and 29 mm dimensions](assets/u-joint-dimensions.png)
 
-All original size constraints were respected
+## Status
 
-🧪 Ready for Testing
-This part is built with simulation in mind. It’s designed to be tested using FEA tools, whether you're checking how it handles stress, identifying potential failure points, or comparing it to the original version.
+The design is ready for finite element analysis, but no analysis results are published here yet. The repository contains the dimensioned render, not the CAD source.
 
+## Next steps
+
+- Publish the CAD source and an STL file
+- Run a stress analysis and compare it with the original version
